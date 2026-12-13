@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+output/
+tests/fixtures/large_10k.csv
